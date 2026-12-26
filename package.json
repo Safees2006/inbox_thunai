@@ -1,0 +1,14 @@
+{
+  "name": "inbox-thunai",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Opt-in Gmail organisation and delayed cleanup from a private Google Sheet",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "demo": "node tests/example.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

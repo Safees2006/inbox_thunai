@@ -1,0 +1,7 @@
+Action	Match by	Value	Label
+LABEL	DOMAIN	github.com	GitHub
+LABEL	SUBJECT	invoice	Finance
+LABEL	DOMAIN	office.example	Work
+LABEL	CATEGORY	PROMOTIONS	Promotions
+KEEP	FROM	manager@example.com	
+OFF	FROM	offers@example.com	
